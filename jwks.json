@@ -1,0 +1,12 @@
+{
+    "keys":  [
+                 {
+                     "kty":  "RSA",
+                     "use":  "sig",
+                     "alg":  "RS256",
+                     "kid":  "marginis-dev-key-1",
+                     "n":  "slko9GHzBrpeYRDvoGXlSqPXVgKPHPY_YhMkUfNJf6Vv0XR_VP19vkHsr-UKHdu5BGfdexBDjfo3mhUppKaewHmkqoK-_J2hK3gzqenlf9ncCtQzpEb4gufTCCEakQW9cAIh_P8SjsO7jiUT8RMOs02bO8HhjYSo9KkrWO5un-3CNakbjsw6D6JKQFBOxtFhG-4wD8CJaG3U7Cb-w9GeOqgbliViZ8nuaVY_V2TSXjfhKARCRqJRDq29I36IPkF8vBPTzLTFoL9pK0f2MOaBVRkI5DXD8jBsE5LnB0wX2uo-FXbHpMnH1wTzYw5aZ3AqiBXgxhiZrFhhje7hRg7JKQ",
+                     "e":  "AQAB"
+                 }
+             ]
+}
